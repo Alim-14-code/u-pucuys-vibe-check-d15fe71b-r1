@@ -1,0 +1,1 @@
+Build me a make.fun entry for the "Vibe Check" bounty: a program that writes one funny, specific sentence naming the vibe our own make.fun bounty codebase gives off — about 190 one-line programs, every repo carrying the same 57-byte owner.json, rank badges tracking prizes that never pay. One line, 1 to 199 characters, no pushing or submitting, just the repo files ready to go.
